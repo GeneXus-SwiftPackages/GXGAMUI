@@ -10,8 +10,8 @@ let package = Package(
 			targets: ["GXGAMUIWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.1.0-beta.22"),
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXGAM.git", exact: "5.1.0-beta.22")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.1.0-beta.24"),
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXGAM.git", exact: "5.1.0-beta.24")
 	],
 	targets: [
 		.target(name: "GXGAMUIWrapper",
@@ -23,8 +23,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXGAMUI",
-			url: "https://pkgs.genexus.dev/iOS/beta/GXGAMUI-5.1.0-beta.22.xcframework.zip",
-			checksum: "0cef061d5c3f4058c13358f9df1652345dfce31429cc1d305cfe1113a82a2eab"
+			url: "https://pkgs.genexus.dev/iOS/beta/GXGAMUI-5.1.0-beta.24.xcframework.zip",
+			checksum: "a39478bba290faedaf815d1d8094e5e196262b8ec9ed6c1ea27097adc57bf372"
 		)
 	]
 )
